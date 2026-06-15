@@ -1,4 +1,4 @@
-# CLAUDE.md — LLM Wiki Schema
+# LLM Wiki Schema
 
 This folder is a personal knowledge base maintained by an LLM agent.
 The human curates sources and asks questions; the agent writes and maintains the entire wiki.
